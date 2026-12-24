@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @GregRRoss
-- I am a developer that has worked with OverTheSun, LLC and with Uber
+- I am a developer that has worked at Uber and OverTheSun, LLC
 - 🌱 I’m currently learning ... Grok CLI
 - My coding language backgrounds include Go, Java, C, Javascript, and Python mainly, but have dabbled in VBA, SQL, Matlab, HTML/CSS, Shell/AWK, LISP, C++, Prolog, Labview, Assembly
 - I know about transistor logic, operating systems, memory management, disk scheduling, algorithms and data structures, MongoDB, JDBC, git, SCRUM, Claude Code, Cursor
